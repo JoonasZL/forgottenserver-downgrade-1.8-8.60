@@ -10,7 +10,11 @@ function onGetFormulaValues(player, level, magicLevel)
 	-- TUNABLE
 	local BASE, ML_MIN, ML_MAX, SHIELD_COEFF, LEVEL_COEFF = 70, 4.0, 7.95, 1.0, 0.20
 	local common = level * LEVEL_COEFF + shielding * SHIELD_COEFF + BASE
-	return common + magicLevel * ML_MIN, common + magicLevel * ML_MAX
+	local minimum, maximum = common + magicLevel * ML_MIN, common + magicLevel * ML_MAX
+	if player and player:getStance() == STANCE_PROTECTOR then
+		minimum, maximum = minimum * 1.10, maximum * 1.10
+	end
+	return minimum, maximum
 end
 
 combat:setCallback(CALLBACK_PARAM_LEVELMAGICVALUE, "onGetFormulaValues")
