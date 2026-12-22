@@ -1,0 +1,1 @@
+-- The Magma Bubble lever and death event are registered in magma.lua.

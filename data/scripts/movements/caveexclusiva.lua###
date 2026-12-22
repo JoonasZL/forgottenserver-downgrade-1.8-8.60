@@ -1,0 +1,80 @@
+-- Este script assume que a lib caveExclusiva já está carregada globalmente
+
+local function isPlayerOwner(player, caveId)
+    if not player or not caveExclusiva.caves[caveId] then
+        print("Erro: Jogador ou caveId inválido em isPlayerOwner (caveId: " .. tostring(caveId) .. ")")
+        return false
+    end
+    local guid = player:getGuid()
+    local caveData = caveExclusiva.caves[caveId]
+    local gStor = caveData.gStor
+    return Game.getStorageValue(gStor) == guid
+end
+
+-- Evento para pisar no tile (teleporte para donos)
+local caveTeleport = MoveEvent()
+
+function caveTeleport.onStepIn(creature, item, position, fromPosition)
+    if not creature:isPlayer() then return true end
+    local player = creature
+    if item:getId() ~= 1959 then return true end -- Tile específico
+    local caveId = item:getActionId()
+    local caveData = caveExclusiva.caves[caveId]
+    if not caveData then
+        print("Erro: Cave não encontrada em onStepIn (ActionID: " .. tostring(caveId) .. ")")
+        player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Esta área não está configurada corretamente.")
+        return true
+    end
+    if isPlayerOwner(player, caveId) then
+        player:setStorageValue(caveExclusiva.storages.inCave, 1)
+        player:teleportTo(caveData.enterPos)
+        player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Você foi teleportado de volta para " .. caveData.caveName)
+        player:getPosition():sendMagicEffect(CONST_ME_TELEPORT)
+    else
+        player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Esta cave não pertence a você. Puxe a alavanca para reivindicá-la.")
+        player:teleportTo(fromPosition, true)
+    end
+    return true
+end
+
+-- Registrar o movimento para cada AID
+for caveId, _ in pairs(caveExclusiva.caves) do
+    caveTeleport:aid(caveId)
+end
+caveTeleport:register()
+
+-- Evento para usar a alavanca (reivindicar a cave)
+local caveLever = Action()
+
+function caveLever.onUse(player, item, fromPosition, target, toPosition, isHotkey)
+    if not player:isPlayer() then
+        print("Erro: Entidade não é jogador em onUse (ItemID: " .. item:getId() .. ", ActionID: " .. item:getActionId() .. ")")
+        return false
+    end
+    if item:getId() ~= caveExclusiva.config.buyItemID then
+        print("Erro: ItemID inválido em onUse (ItemID: " .. item:getId() .. ", esperado: " .. caveExclusiva.config.buyItemID .. ")")
+        return false
+    end
+    local caveId = item:getActionId()
+    local caveData = caveExclusiva.caves[caveId]
+    if not caveData then
+        print("Erro: Cave não encontrada em onUse (ActionID: " .. tostring(caveId) .. ")")
+        player:sendTextMessage(MESSAGE_EVENT_ADVANCE, "Esta alavanca não está configurada corretamente.")
+        return false
+    end
+    print("Tentando reivindicar cave " .. caveData.caveName .. " (caveId: " .. caveId .. ") para jogador " .. player:getName())
+    -- Tenta reivindicar a cave
+    if caveExclusiva.setCaveTo(player, caveId) then
+        print("Cave " .. caveData.caveName .. " reivindicada com sucesso por " .. player:getName())
+        return true
+    else
+        print("Falha ao reivindicar cave " .. caveData.caveName .. " para " .. player:getName())
+        return false
+    end
+end
+
+-- Registrar o uso da alavanca para cada AID
+for caveId, _ in pairs(caveExclusiva.caves) do
+    caveLever:aid(caveId)
+end
+caveLever:register()

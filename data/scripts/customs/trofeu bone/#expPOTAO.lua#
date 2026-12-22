@@ -1,0 +1,316 @@
+-- EXP Potions (DB-backed, sem drift) + logger  —  versão otimizada (menos UPDATEs)
+-- - Persistência no MySQL usando UNIX_TIMESTAMP()
+-- - Espelho em storages para runtime (sem spam de DB)
+-- - De-dup nos clears/expirações para evitar UPDATE repetidos
+
+dofile('data/lib/core/elixir_logger.lua')
+
+local cfg = {
+  -- storages para runtime (espelho)
+  st_type       = 58901, -- 0: nenhum, 1: normal, 2: store
+  st_value      = 58902, -- multiplicador *1000
+  st_expires    = 58903, -- unix
+  st_remain_min = 58904, -- opcional: saldo redundante (min)
+
+  potions_normal = {
+    [51604] = { bonus = 1.5, duration = 15*60 }, -- 50%
+    [51569] = { bonus = 2.0, duration = 30*60 }, -- 100%
+  },
+  potion_store = {
+    id = 51622, bonus = 2.5, duration_per = 60*60, -- 150% (+1h por poção)
+  },
+
+  msg = {
+    activate_normal      = "Você ativou um bônus de %.1f%% de EXP por %d minutos.",
+    activate_store_first = "Você ativou um bônus de 150%% de EXP por %d minutos.",
+    activate_store_add   = "Você adicionou %d minutos ao seu bônus de EXP. Tempo restante: %d minutos.",
+    block_active         = "Você já possui um bônus de EXP ativo. Tempo restante: %d minutos.",
+    expiration           = "Seu bônus de EXP expirou.",
+    check_active         = "Seu bônus de +%.1f%% EXP expira em %d minutos.",
+    check_inactive       = "Você não possui bônus de EXP ativo no momento.",
+  },
+
+  db_table = "player_exp_bonus",
+}
+
+-- ---------- helpers de storages (espelho) ----------
+
+local function gs(p, k)
+  local v = p:getStorageValue(k)
+  if v < 0 then return 0 end
+  return v
+end
+
+local function setMirror(p, t, v1000, exp_unix)
+  p:setStorageValue(cfg.st_type,    t or 0)
+  p:setStorageValue(cfg.st_value,   v1000 or 0)
+  p:setStorageValue(cfg.st_expires, exp_unix or 0)
+  if exp_unix and exp_unix > 0 then
+    local rem = math.max(0, math.floor((exp_unix - os.time())/60))
+    p:setStorageValue(cfg.st_remain_min, rem)
+  else
+    p:setStorageValue(cfg.st_remain_min, 0)
+  end
+end
+
+-- ---------- DB ops ----------
+
+local function dbFetch(playerId)
+  local q = string.format(
+    "SELECT `bonus_type`,`bonus_value`,`expires_at` FROM `%s` WHERE `player_id`=%d LIMIT 1;",
+    cfg.db_table, playerId
+  )
+  local r = db.storeQuery(q)
+  if not r then return 0,0,0 end
+  local t = result.getNumber(r, "bonus_type") or 0
+  local v = result.getNumber(r, "bonus_value") or 0
+  local e = result.getNumber(r, "expires_at") or 0
+  result.free(r)
+  return t, v, e
+end
+
+local function dbUpsertSet(playerId, bonusType, bonusValue1000, addSeconds, stackMode)
+  -- stackMode: "set" (NOW + add) | "extend" (GREATEST(expires, NOW) + add)
+  local nowExpr = "UNIX_TIMESTAMP()"
+  local expExpr = (stackMode == "extend")
+    and string.format("GREATEST(`expires_at`, %s) + %d", nowExpr, addSeconds)
+    or  string.format("%s + %d", nowExpr, addSeconds)
+
+  local sql = string.format([[
+    INSERT INTO `%s` (`player_id`,`bonus_type`,`bonus_value`,`expires_at`,`updated_at`)
+    VALUES (%d,%d,%d,%s,%s)
+    ON DUPLICATE KEY UPDATE
+      `bonus_type`=VALUES(`bonus_type`),
+      `bonus_value`=VALUES(`bonus_value`),
+      `expires_at`=%s,
+      `updated_at`=%s;
+  ]], cfg.db_table, playerId, bonusType, bonusValue1000, expExpr, nowExpr, expExpr, nowExpr)
+
+  return db.query(sql)
+end
+
+-- Clear “inteligente”: só atualiza se algo != 0 (evita UPDATE inútil)
+local function dbClearHard(playerId)
+  local sql = string.format([[
+    UPDATE `%s`
+       SET `bonus_type`=0, `bonus_value`=0, `expires_at`=0, `updated_at`=UNIX_TIMESTAMP()
+     WHERE `player_id`=%d
+       AND (`bonus_type`<>0 OR `bonus_value`<>0 OR `expires_at`<>0);
+  ]], cfg.db_table, playerId)
+  return db.query(sql)
+end
+
+-- ---------- De-dup e timers ----------
+
+local timers = {}       -- pid -> true (timer agendado)
+local pendingClear = {} -- pid -> true (clear pendente/agendado)
+
+local function scheduleExpiration(playerId)
+  if timers[playerId] then
+    return -- já existe um timer pendente pra esse player
+  end
+
+  local p = Player(playerId)
+  if not p then return end
+
+  local exp = gs(p, cfg.st_expires)
+  local now = os.time()
+  if exp <= now or exp == 0 then
+    -- expirado no runtime: limpa espelho e agenda um clear único na DB
+    setMirror(p, 0, 0, 0)
+    if not pendingClear[playerId] then
+      pendingClear[playerId] = true
+      addEvent(function(pid)
+        pendingClear[pid] = nil
+        dbClearHard(pid)
+      end, 0, playerId)
+    end
+    return
+  end
+
+  timers[playerId] = true
+  local delay = (exp - now) * 1000
+
+  addEvent(function(pid)
+    timers[pid] = nil
+
+    local pp = Player(pid)
+    if not pp then
+      -- jogador offline: faz verificação direto no banco e limpa uma vez se preciso
+      local t_db, _, e_db = dbFetch(pid)
+      if t_db == 0 or e_db <= os.time() then
+        if not pendingClear[pid] then
+          pendingClear[pid] = true
+          addEvent(function(ppid) pendingClear[ppid] = nil; dbClearHard(ppid) end, 0, pid)
+        end
+      else
+        -- ainda ativo (foi estendido enquanto offline) ? reagenda
+        addEvent(function(ppid) scheduleExpiration(ppid) end, 0, pid)
+      end
+      return
+    end
+
+    -- jogador online: reconfirma com DB (cobre estender offline)
+    local t_db, v_db, e_db = dbFetch(pid)
+    if t_db == 0 or e_db <= os.time() then
+      setMirror(pp, 0, 0, 0)
+      if not pendingClear[pid] then
+        pendingClear[pid] = true
+        addEvent(function(ppid) pendingClear[ppid] = nil; dbClearHard(ppid) end, 0, pid)
+      end
+      pp:sendTextMessage(MESSAGE_EVENT_ADVANCE, cfg.msg.expiration)
+    else
+      -- ainda ativo: reespelha e reagenda
+      setMirror(pp, t_db, v_db, e_db)
+      scheduleExpiration(pid)
+    end
+  end, delay, playerId)
+end
+
+local function syncFromDB(p)
+  local pid = p:getGuid()
+  local t, v, e = dbFetch(pid)
+  setMirror(p, t, v, e)
+  if e > os.time() and t > 0 then
+    scheduleExpiration(pid)
+  end
+end
+
+-- ---------- Uso das poções ----------
+
+local useExpPotion = Action()
+function useExpPotion.onUse(player, item, fromPos, target, toPos, isHotkey)
+  if not player then return false end
+  local itemId = item:getId()
+  local pid = player:getGuid()
+  local now = os.time()
+
+  -- espelho atual (runtime)
+  local curType = gs(player, cfg.st_type)
+  local curExp  = gs(player, cfg.st_expires)
+
+  -- Poções normais
+  local norm = cfg.potions_normal[itemId]
+  if norm then
+    -- Bloqueia se já houver bônus ativo no DB (reconfirma para não depender só do espelho)
+    local t_db, _, e_db = dbFetch(pid)
+    if (t_db > 0 and e_db > now) or (curType > 0 and curExp > now) then
+      local remaining = math.max(0, math.floor(((e_db > 0 and e_db or curExp) - now) / 60))
+      player:sendTextMessage(MESSAGE_STATUS_WARNING, string.format(cfg.msg.block_active, remaining))
+      return true
+    end
+
+    local v1000 = math.floor(norm.bonus * 1000 + 0.5)
+    dbUpsertSet(pid, 1, v1000, norm.duration, "set")
+
+    local t2, v2, e2 = dbFetch(pid)  -- pega o UNIX do banco
+    setMirror(player, t2, v2, e2)
+    scheduleExpiration(pid)
+
+    local percent = (norm.bonus - 1) * 100
+    player:sendTextMessage(MESSAGE_EVENT_ADVANCE, string.format(cfg.msg.activate_normal, percent, norm.duration/60))
+
+    logElixirUse(player, item)
+    item:remove(1)
+    return true
+  end
+
+  -- Poção store (150%) — sempre empilha
+  if itemId == cfg.potion_store.id then
+    local add = cfg.potion_store.duration_per
+    local v1000 = math.floor(cfg.potion_store.bonus * 1000 + 0.5)
+
+    dbUpsertSet(pid, 2, v1000, add, "extend")
+
+    local _, _, e2 = dbFetch(pid)
+    local remaining = math.max(0, math.floor((e2 - os.time())/60))
+
+    if curType == 2 and curExp > now then
+      player:sendTextMessage(MESSAGE_EVENT_ADVANCE, string.format(cfg.msg.activate_store_add, add/60, remaining))
+    else
+      player:sendTextMessage(MESSAGE_EVENT_ADVANCE, string.format(cfg.msg.activate_store_first, add/60))
+    end
+
+    setMirror(player, 2, v1000, e2)
+    scheduleExpiration(pid)
+
+    logElixirUse(player, item)
+    item:remove(1)
+    return true
+  end
+
+  return false
+end
+
+for id in pairs(cfg.potions_normal) do useExpPotion:id(id) end
+useExpPotion:id(cfg.potion_store.id)
+useExpPotion:register()
+
+-- ---------- Ganho de EXP ----------
+
+EventCallback.onGainExperience = function(self, source, exp, rawExp, sendMessage)
+  if not self:isPlayer() then return exp end
+
+  local now = os.time()
+  local t = gs(self, cfg.st_type)
+  local e = gs(self, cfg.st_expires)
+  local v = gs(self, cfg.st_value) / 1000
+
+  if t > 0 and e > now and v >= 1 then
+    -- mantém saldo redundante (runtime only; sem DB write)
+    self:setStorageValue(cfg.st_remain_min, math.max(0, math.floor((e-now)/60)))
+
+    local newExp = math.floor(exp * v)
+    if sendMessage then
+      self:sendTextMessage(MESSAGE_INFO_DESCR, string.format("Received %d EXP.", exp))
+      self:sendTextMessage(MESSAGE_INFO_DESCR, string.format("+%d bonus EXP.", newExp - exp))
+    end
+    return newExp
+  else
+    -- expirado: **NÃO** escreve na DB aqui para evitar spam
+    -- só limpa o espelho; a DB será limpa uma vez pelo scheduler/clear de-duplicado
+    if t ~= 0 or e ~= 0 then
+      setMirror(self, 0, 0, 0)
+      -- agenda um clear único (deduplicado) se necessário
+      local pid = self:getGuid()
+      if not pendingClear[pid] then
+        pendingClear[pid] = true
+        addEvent(function(ppid) pendingClear[ppid] = nil; dbClearHard(ppid) end, 0, pid)
+      end
+    end
+
+    if sendMessage then
+      self:sendTextMessage(MESSAGE_INFO_DESCR, string.format("Received %d EXP.", exp))
+    end
+    return exp
+  end
+end
+EventCallback:register()
+
+-- ---------- Login: sincroniza do DB e agenda ----------
+
+local loginEvent = CreatureEvent("ExpBonusLoginDB")
+function loginEvent.onLogin(player)
+  syncFromDB(player)
+  return true
+end
+loginEvent:type("login")
+loginEvent:register()
+
+-- ---------- Talkaction !potbonus (consulta DB direto) ----------
+
+local ta = TalkAction("!potbonus")
+function ta.onSay(player, words, param, type)
+  local t, v, e = dbFetch(player:getGuid())
+  local now = os.time()
+  if t > 0 and e > now then
+    local minutes = math.floor((e - now)/60)
+    local percent = (v/1000 - 1)*100
+    player:sendTextMessage(MESSAGE_EXPERIENCE, string.format(cfg.msg.check_active, percent, minutes))
+  else
+    player:sendTextMessage(MESSAGE_EXPERIENCE, cfg.msg.check_inactive)
+  end
+  return false
+end
+ta:separator(" ")
+ta:register()

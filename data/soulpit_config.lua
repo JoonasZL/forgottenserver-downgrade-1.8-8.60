@@ -1,0 +1,50 @@
+-- The original Soulpit hall and arena are already present in fonticakmap.otbm.
+return {
+    requiredLevel = 8,
+    maximumPlayers = 5,
+    timeToKick = 10 * 60 * 1000,
+    timeToSpawnMonsters = 4000,
+    checkMonstersDelay = 4500,
+    spawnRetries = 3,
+    victoryExitDelay = 10000,
+    conditionSubId = 938,
+    zoneArea = {fromPos = Position(32362, 31132, 8), toPos = Position(32390, 31153, 8)},
+    obeliskPos = Position(32375, 31157, 8),
+    bossPosition = Position(32376, 31144, 8),
+    playerExitDestination = Position(32373, 31151, 8),
+    arenaExit = Position(32375, 31153, 8),
+    lobbyReturn = Position(32373, 31158, 8),
+    lobbyExit = Position(32374, 31173, 8),
+    emergencyExit = Position(32349, 31032, 3),
+    entrancePos = {
+        { fromPos = Position(32350, 31030, 3), toPos = Position(32374, 31171, 8) },
+        { fromPos = Position(32349, 31030, 3), toPos = Position(32374, 31171, 8) },
+    },
+    playerPositions = {
+        Position(32375, 31158, 8), Position(32375, 31159, 8),
+        Position(32375, 31160, 8), Position(32375, 31161, 8),
+        Position(32375, 31162, 8),
+    },
+    waves = {
+        {stacks = {[1] = 7}, resilienceMs = 2000},
+        {stacks = {[1] = 4, [5] = 3}, resilienceMs = 3000},
+        {stacks = {[1] = 5, [15] = 2}, resilienceMs = 4000},
+        {stacks = {[1] = 3, [5] = 3, [40] = 1}, resilienceMs = 5000},
+    },
+    initialDamageReduction = 50,
+    effects = {
+        [1] = CONST_ME_TELEPORT, [5] = CONST_ME_ORANGETELEPORT,
+        [15] = CONST_ME_REDTELEPORT, [40] = CONST_ME_PURPLETELEPORT,
+    },
+    itemIds = {
+        ominousSoulCore = 49163, soulPrism = 49164, exaltedCore = 37110,
+        largeObeliskInactive = 47367, largeObeliskActive = 47379,
+    },
+    drops = {sameMonster = 15, soulCore = 5, ominous = 2, soulPrism = 4},
+    soulseals = {perWeeklyTask = 1, costs = {[0] = 10, 20, 30, 40, 50, 60}},
+    bossAbilities = {
+        overpower = {chance = 50, damagePercent = 125},
+        enrage = {{0.2, 0.4}, {0.4, 0.6}, {0.6, 0.75}, {0.8, 0.9}},
+        opressor = {interval = 2000, rootFear = 25, powerless = 30, intenseHex = 15, duration = 3000},
+    },
+}

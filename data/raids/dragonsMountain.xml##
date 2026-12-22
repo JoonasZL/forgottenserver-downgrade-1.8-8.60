@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<raid>
+	<!-- Message broadcast -->
+	<announce delay="1000" type="warning" message="Dragons are attacking in Black City!" />
+
+	<!-- Checked center: Position(134, 62, 7) -->
+	<areaspawn delay="2000" radius="18" centerx="134" centery="62" centerz="7">
+		<monster name="Dragon Lord" amount="10" />
+		<monster name="Dragon Lord Hatchling" amount="10" />
+	</areaspawn>
+
+	<!-- Checked center: Position(154, 62, 7) -->
+	<areaspawn delay="2000" radius="29" centerx="154" centery="62" centerz="7">
+		<monster name="Dragon" amount="20" />
+		<monster name="Dragon Hatchling" amount="20" />
+	</areaspawn>
+
+	<!-- Checked center: Position(180, 62, 7) -->
+	<areaspawn delay="2000" radius="22" centerx="180" centery="62" centerz="7">
+		<monster name="Dragon" amount="20" />
+		<monster name="Dragon Hatchling" amount="20" />
+	</areaspawn>
+
+	<!-- Checked center: Position(169, 45, 7) -->
+	<areaspawn delay="2000" radius="16" centerx="169" centery="45" centerz="7">
+		<monster name="Dragon Lord" amount="15" />
+		<monster name="Dragon Lord Hatchling" amount="15" />
+	</areaspawn>
+
+	<!-- Checked center: Position(134, 46, 7) -->
+	<areaspawn delay="2000" radius="10" centerx="134" centery="46" centerz="7">
+		<monster name="Dragon Lord" amount="5" />
+		<monster name="Dragon Lord Hatchling" amount="5" />
+	</areaspawn>
+</raid>

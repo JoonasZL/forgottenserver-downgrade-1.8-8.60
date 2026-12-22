@@ -1,0 +1,1 @@
+-- Sharpshooter is registered by data/scripts/spells/support/sharpshooter.lua.

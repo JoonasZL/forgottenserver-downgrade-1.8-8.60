@@ -1,0 +1,2 @@
+-- Help guidance is sent privately by data/scripts/chatchannels/help.lua onJoin.
+-- The previous periodic broadcast is intentionally disabled.

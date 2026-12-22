@@ -1,0 +1,812 @@
+﻿NPC	Item	ID	PrecoPagoGold
+Alesar	poison dagger	3299	50
+Alesar	mystic turban	3574	150
+Alesar	scimitar	3307	150
+Alesar	dark helmet	3384	250
+Alesar	dark armor	3383	400
+Alesar	strange helmet	3373	500
+Alesar	black shield	3429	800
+Alesar	ancient shield	3432	900
+Alesar	serpent sword	3297	900
+Alesar	dragon hammer	3322	2000
+Alesar	knight axe	3318	2000
+Alesar	titan axe	7413	4000
+Alesar	knight armor	3370	5000
+Alesar	knight legs	3371	5000
+Alesar	warrior helmet	3369	5000
+Alesar	skull staff	3324	6000
+Alesar	haunted blade	7407	8000
+Alesar	tower shield	3428	8000
+Alesar	bonebreaker	7428	10000
+Alesar	dreaded cleaver	7419	15000
+Alesar	vampire shield	3434	15000
+Alesar	giant sword	3281	17000
+Alesar	ornamented axe	7411	20000
+Alesar	onyx flail	7421	22000
+Yaman	strange talisman	3045	30
+Yaman	life ring	3052	50
+Yaman	mysterious fetish	3078	50
+Yaman	silver amulet	3054	50
+Yaman	ankh	3077	100
+Yaman	dragon necklace	3085	100
+Yaman	dwarven ring	3097	100
+Yaman	energy ring	3051	100
+Yaman	protection amulet	3084	100
+Yaman	ring of healing	3098	100
+Yaman	snakebite rod	3066	100
+Yaman	time ring	3053	100
+Yaman	moonlight rod	3070	200
+Yaman	might ring	3048	250
+Yaman	necrotic rod	3069	1000
+Yaman	northwind rod	8083	1500
+Yaman	terra rod	3065	2000
+Yaman	hailstorm rod	3067	3000
+Yaman	springsprout rod	8084	3600
+Yaman	underworld rod	8082	4400
+Yaman	muck rod	16117	6000
+Yaman	glacial rod	16118	6500
+Nah'Bob	broadsword	3301	500
+Nah'Bob	obsidian lance	3313	500
+Nah'Bob	noble armor	3380	900
+Nah'Bob	ice rapier	3284	1000
+Nah'Bob	spike sword	3271	1000
+Nah'Bob	bonelord shield	3418	1200
+Nah'Bob	war hammer	3279	1200
+Nah'Bob	guardian shield	3415	2000
+Nah'Bob	crown helmet	3385	2500
+Nah'Bob	glorious axe	7454	3000
+Nah'Bob	dragon shield	3416	4000
+Nah'Bob	fire sword	3280	4000
+Nah'Bob	angelic axe	7436	5000
+Nah'Bob	crusader helmet	3391	6000
+Nah'Bob	crown shield	3419	8000
+Nah'Bob	fire axe	3320	8000
+Nah'Bob	dragon lance	3302	9000
+Nah'Bob	blue robe	3567	10000
+Nah'Bob	shadow sceptre	7451	10000
+Nah'Bob	crown armor	3381	12000
+Nah'Bob	crown legs	3382	12000
+Nah'Bob	phoenix shield	3439	16000
+Nah'Bob	thaian sword	7391	16000
+Nah'Bob	butcher's axe	7412	18000
+Nah'Bob	queen's sceptre	7410	20000
+Nah'Bob	boots of haste	3079	30000
+Nah'Bob	royal helmet	3392	30000
+Yasir	wood	5901	5
+Yasir	acorn	10296	10
+Yasir	lump of dirt	9692	10
+Yasir	pig foot	9693	10
+Yasir	poison spider shell	11485	10
+Yasir	powder herb	3739	10
+Yasir	spider fangs	8031	10
+Yasir	badger fur	903	15
+Yasir	cobra tongue	9634	15
+Yasir	piece of crocodile leather	10279	15
+Yasir	star herb	3736	15
+Yasir	wool	10319	15
+Yasir	broken helmet	11453	20
+Yasir	damselfly wing	17458	20
+Yasir	downy feather	11684	20
+Yasir	fern	3737	20
+Yasir	glob of mercury	9053	20
+Yasir	goblin ear	11539	20
+Yasir	piece of archer armor	11483	20
+Yasir	sandcrawler shell	10456	20
+Yasir	stone herb	3735	20
+Yasir	swamp grass	9686	20
+Yasir	swampling moss	17822	20
+Yasir	winter wolf fur	10295	20
+Yasir	damselfly eye	17463	25
+Yasir	fir cone	19111	25
+Yasir	glob of acid slime	9054	25
+Yasir	nettle spit	11476	25
+Yasir	pile of grave earth	11484	25
+Yasir	scorpion tail	9651	25
+Yasir	shaggy tail	10407	25
+Yasir	troll green	3741	25
+Yasir	centipede leg	10301	28
+Yasir	bamboo stick	11445	30
+Yasir	broken crossbow	11451	30
+Yasir	bunch of troll hair	9689	30
+Yasir	chicken feather	5890	30
+Yasir	flask of embalming fluid	11466	30
+Yasir	frosty ear of a troll	9648	30
+Yasir	girlish hair decoration	11443	30
+Yasir	glob of tar	9055	30
+Yasir	hatched rorc egg	18997	30
+Yasir	orc leather	11479	30
+Yasir	pelvis bone	11481	30
+Yasir	piece of swampling wood	17823	30
+Yasir	polar bear paw	9650	30
+Yasir	rotten piece of cloth	10291	30
+Yasir	warwolf fur	10318	30
+Yasir	bola	17809	35
+Yasir	broken shamanic staff	11452	35
+Yasir	carrion worm fang	10275	35
+Yasir	crab pincers	10272	35
+Yasir	dowser	19110	35
+Yasir	silky fur	10292	35
+Yasir	earflap	17819	40
+Yasir	half-digested stones	27369	40
+Yasir	honeycomb	5902	40
+Yasir	horoscope	18926	40
+Yasir	red hair dye	17855	40
+Yasir	veal	32009	40
+Yasir	compass	10302	45
+Yasir	elvish talisman	9635	45
+Yasir	piece of scarab shell	9641	45
+Yasir	shamanic hood	11478	45
+Yasir	dark rosary	10303	48
+Yasir	antlers	10297	50
+Yasir	bat wing	5894	50
+Yasir	beer tap	32114	50
+Yasir	carniphila seeds	10300	50
+Yasir	cheese cutter	17817	50
+Yasir	elven scouting glass	11464	50
+Yasir	heaven blossom	3657	50
+Yasir	luminescent crystal pickaxe	32711	50
+Yasir	marsh stalker feather	17462	50
+Yasir	mutated flesh	10308	50
+Yasir	piece of warrior armor	11482	50
+Yasir	poisonous slime	9640	50
+Yasir	skunk tail	10274	50
+Yasir	striped fur	10293	50
+Yasir	terramite eggs	10453	50
+Yasir	trollroot	11515	50
+Yasir	banana sash	11511	55
+Yasir	cyclops toe	9657	55
+Yasir	half-digested piece of meat	10283	55
+Yasir	venison	18995	55
+Yasir	blue glass plate	29345	60
+Yasir	ghoul snack	11467	60
+Yasir	lion's mane	9691	60
+Yasir	meat hammer	32093	60
+Yasir	miraculum	11474	60
+Yasir	protective charm	11444	60
+Yasir	terramite legs	10454	60
+Yasir	tooth file	18924	60
+Yasir	witch broom	9652	60
+Yasir	marsh stalker beak	17461	65
+Yasir	rope belt	11492	66
+Yasir	gloom wolf fur	22007	70
+Yasir	hardened bone	5925	70
+Yasir	rorc feather	18993	70
+Yasir	small pitchfork	11513	70
+Yasir	wolf paw	5897	70
+Yasir	minotaur horn	11472	75
+Yasir	nettle blossom	10314	75
+Yasir	bonelord eye	5898	80
+Yasir	deepling scales	14017	80
+Yasir	demonic skeletal hand	9647	80
+Yasir	geomancer's robe	11458	80
+Yasir	hunter's quiver	11469	80
+Yasir	lancer beetle shell	10455	80
+Yasir	mad froth	17854	80
+Yasir	minotaur leather	5878	80
+Yasir	rare earth	27301	80
+Yasir	skull belt	11480	80
+Yasir	tarantula egg	10281	80
+Yasir	half-eaten brain	9659	85
+Yasir	orcish gear	11477	85
+Yasir	deepling breaktime snack	14011	90
+Yasir	elven astral observer	11465	90
+Yasir	gauze bandage	9649	90
+Yasir	ghostly tissue	9690	90
+Yasir	holy orchid	5922	90
+Yasir	incantation notes	18929	90
+Yasir	lancet	18925	90
+Yasir	turtle shell	5899	90
+Yasir	small flask of eyedrops	11512	95
+Yasir	spooky blue eye	9642	95
+Yasir	terrorbird beak	10273	95
+Yasir	bear paw	5896	100
+Yasir	bloody pincers	9633	100
+Yasir	broken halberd	10418	100
+Yasir	brown piece of cloth	5913	100
+Yasir	dragon's tail	11457	100
+Yasir	fox paw	27462	100
+Yasir	green dragon leather	5877	100
+Yasir	green dragon scale	5920	100
+Yasir	kongra's shoulderpad	11471	100
+Yasir	mammoth tusk	10321	100
+Yasir	milk churn	32011	100
+Yasir	spider silk	5879	100
+Yasir	spiked iron ball	10408	100
+Yasir	stonerefiner's skull	27606	100
+Yasir	thorn	9643	100
+Yasir	tusk	3044	100
+Yasir	vampire dust	5905	100
+Yasir	white piece of cloth	5909	100
+Yasir	bloody dwarven beard	17827	110
+Yasir	colourful feather	11514	110
+Yasir	pirate coin	35572	110
+Yasir	purple robe	11473	110
+Yasir	widow's mandibles	10411	110
+Yasir	elven hoof	18994	115
+Yasir	haunted piece of wood	9683	115
+Yasir	ape fur	5883	120
+Yasir	book of prayers	9646	120
+Yasir	broken slicer	11661	120
+Yasir	chasm spawn tail	27604	120
+Yasir	cow bell	32012	120
+Yasir	dirty turban	11456	120
+Yasir	geomancer's staff	11463	120
+Yasir	lizard scale	5881	120
+Yasir	lost soul	32227	120
+Yasir	rorc egg	18996	120
+Yasir	rotten feather	40527	120
+Yasir	safety pin	11493	120
+Yasir	stone wing	10278	120
+Yasir	tattered piece of robe	9684	120
+Yasir	wild flowers	25691	120
+Yasir	wimp tooth chain	17847	120
+Yasir	broken longbow	34161	130
+Yasir	dung ball	14225	130
+Yasir	high guard shoulderplates	10416	130
+Yasir	lump of earth	10305	130
+Yasir	swarmer antenna	14076	130
+Yasir	ritual tooth	40528	135
+Yasir	jungle moa feather	39403	140
+Yasir	lost bracers	17853	140
+Yasir	quara tentacle	11487	140
+Yasir	bone fetish	17831	150
+Yasir	bone shoulderplate	10404	150
+Yasir	bone toothpick	24380	150
+Yasir	cheesy figurine	17818	150
+Yasir	compound eye	14083	150
+Yasir	cultish robe	9639	150
+Yasir	elder bonelord tentacle	10276	150
+Yasir	eye of a deepling	12730	150
+Yasir	fish fin	5895	150
+Yasir	grappling hook	35588	150
+Yasir	lizard leather	5876	150
+Yasir	mutated rat tail	9668	150
+Yasir	orc tooth	10196	150
+Yasir	parder fur	39418	150
+Yasir	parder tooth	39417	150
+Yasir	seeds	647	150
+Yasir	shimmering beetles	25686	150
+Yasir	small oil lamp	2933	150
+Yasir	thick fur	10307	150
+Yasir	vampire's cape chain	18927	150
+Yasir	yellow piece of cloth	5914	150
+Yasir	zaogun shoulderplates	10414	150
+Yasir	basalt figurine	17857	160
+Yasir	frost giant pelt	9658	160
+Yasir	holy ash	17850	160
+Yasir	jungle moa claw	39404	160
+Yasir	werebadger claws	22051	160
+Yasir	wereboar tusks	22054	165
+Yasir	skull shatterer	17849	170
+Yasir	terramite shell	10452	170
+Yasir	dragon priest's wandtip	10444	175
+Yasir	gold-brocaded cloth	40529	175
+Yasir	rhino hide	24388	175
+Yasir	wereboar hooves	22053	175
+Yasir	book of necromantic rituals	10320	180
+Yasir	cracked alabaster vase	24385	180
+Yasir	deepling warts	14012	180
+Yasir	green bandage	25697	180
+Yasir	green glass plate	29346	180
+Yasir	jewelled belt	11470	180
+Yasir	ogre ear stud	22188	180
+Yasir	pirat's tail	35573	180
+Yasir	werewolf fangs	22052	180
+Yasir	werebadger skull	22055	185
+Yasir	werebear fur	22057	185
+Yasir	black hood	9645	190
+Yasir	bonecarving knife	17830	190
+Yasir	goanna meat	31560	190
+Yasir	lion cloak patch	34162	190
+Yasir	waspoid wing	14081	190
+Yasir	werebear skull	22056	195
+Yasir	beetle carapace	24381	200
+Yasir	blue piece of cloth	5912	200
+Yasir	boggy dreads	9667	200
+Yasir	dandelion seeds	25695	200
+Yasir	fairy wings	25694	200
+Yasir	fig leaf	25742	200
+Yasir	fur shred	34164	200
+Yasir	green piece of cloth	5910	200
+Yasir	guidebook	25745	200
+Yasir	mouldy powder	35596	200
+Yasir	red dragon leather	5948	200
+Yasir	red dragon scale	5882	200
+Yasir	shamanic talisman	22184	200
+Yasir	strange symbol	3058	200
+Yasir	undead heart	10450	200
+Yasir	warmaster's wristguards	10405	200
+Yasir	werefox tail	27463	200
+Yasir	dream essence egg	30005	205
+Yasir	basalt fetish	17856	210
+Yasir	bony tail	10277	210
+Yasir	brimstone shell	11703	210
+Yasir	broken mitmah necklace	44438	210
+Yasir	crawler head plating	14079	210
+Yasir	katex' blood	34100	210
+Yasir	lion seal	34163	210
+Yasir	ogre nose ring	22189	210
+Yasir	pieces of magic chalk	18930	210
+Yasir	poison gland	29348	210
+Yasir	bright bell	30324	220
+Yasir	hydrophytes	39410	220
+Yasir	manticore tail	31439	220
+Yasir	werehyaena nose	33943	220
+Yasir	blue goanna scale	31559	230
+Yasir	broken throwing axe	17851	230
+Yasir	carnisylvan bark	36806	230
+Yasir	deepling guard belt buckle	14010	230
+Yasir	scroll of heroic deeds	11510	230
+Yasir	utua's poison	34101	230
+Yasir	chasm spawn abdomen	27603	240
+Yasir	lamassu horn	31442	240
+Yasir	tail of corruption	11672	240
+Yasir	yapunac dagger	44440	240
+Yasir	carnisylvan finger	36805	250
+Yasir	colourful snail shell	25696	250
+Yasir	crystal bone	23521	250
+Yasir	dark bell	30325	250
+Yasir	glistening bone	23522	250
+Yasir	golden brush	25689	250
+Yasir	jungle moa egg	39405	250
+Yasir	lost husher's staff	17848	250
+Yasir	necromantic robe	11475	250
+Yasir	perfect behemoth fang	5893	250
+Yasir	petrified scream	10420	250
+Yasir	plasma pearls	23506	250
+Yasir	sample of monster blood	27874	250
+Yasir	shark fins	35574	250
+Yasir	skull fetish	22191	250
+Yasir	small energy ball	23524	250
+Yasir	spectral silver nugget	32725	250
+Yasir	torn shirt	25744	250
+Yasir	weaver's wandtip	10397	250
+Yasir	ancient belt buckle	24384	260
+Yasir	condensed energy	23501	260
+Yasir	goanna claw	31561	260
+Yasir	purified soul	32228	260
+Yasir	rhino horn	24389	265
+Yasir	wyvern talisman	9644	265
+Yasir	diremaw legs	27598	270
+Yasir	empty honey glass	31331	270
+Yasir	energy vein	23508	270
+Yasir	frozen lightning	23519	270
+Yasir	golden lotus brooch	21974	270
+Yasir	lion crest	34160	270
+Yasir	plasmatic lightning	23520	270
+Yasir	red goanna scale	31558	270
+Yasir	vampire teeth	9685	275
+Yasir	crystal of the mitmah	44439	280
+Yasir	cultish mask	9638	280
+Yasir	damaged armor plates	28822	280
+Yasir	frosty heart	9661	280
+Yasir	lost basher's spike	17826	280
+Yasir	mantassin tail	11489	280
+Yasir	scarab pincers	9631	280
+Yasir	sparkion stings	23505	280
+Yasir	spellsinger's seal	14008	280
+Yasir	werepanther claw	43731	280
+Yasir	yirkas' egg	34102	280
+Yasir	deeptags	14013	290
+Yasir	sparkion claw	23502	290
+Yasir	black wool	11448	300
+Yasir	dangerous proto matter	23515	300
+Yasir	demon dust	5526	300
+Yasir	energy ball	23523	300
+Yasir	instable proto matter	23516	300
+Yasir	ivory carving	33945	300
+Yasir	lizard essence	11680	300
+Yasir	red piece of cloth	5911	300
+Yasir	rhino horn carving	24386	300
+Yasir	sparkion tail	23503	300
+Yasir	srezz' eye	34103	300
+Yasir	strange proto matter	23513	300
+Yasir	volatile proto matter	23514	300
+Yasir	manticore ear	31440	310
+Yasir	solid rage	23517	310
+Yasir	sparkion legs	23504	310
+Yasir	blood preservation	11449	320
+Yasir	cursed shoulder spikes	10410	320
+Yasir	makara tongue	39402	320
+Yasir	tarnished rhino figurine	24387	320
+Yasir	waspoid claw	14080	320
+Yasir	flotsam	39407	330
+Yasir	key to the drowned library	14009	330
+Yasir	lamassu hoof	31441	330
+Yasir	broken draken mail	11660	340
+Yasir	naga archer scales	39413	340
+Yasir	naga warrior scales	39414	340
+Yasir	spitter nose	14078	340
+Yasir	bashmu feather	36823	350
+Yasir	cave devourer legs	27601	350
+Yasir	diremaw brainpan	27597	350
+Yasir	glowing rune	28570	350
+Yasir	hair of a banshee	11446	350
+Yasir	hemp rope	20206	350
+Yasir	makara fin	39401	350
+Yasir	peacock feather fan	21975	350
+Yasir	quara eye	11488	350
+Yasir	spark sphere	23518	350
+Yasir	werehyaena talisman	33944	350
+Yasir	blood tincture in a vial	18928	360
+Yasir	coral branch	39406	360
+Yasir	deepling ridge	14041	360
+Yasir	essence of a bad dream	10306	360
+Yasir	sphinx tiara	31438	360
+Yasir	ice flower	30058	370
+Yasir	fiery heart	9636	375
+Yasir	brimstone fangs	11702	380
+Yasir	giant eye	10280	380
+Yasir	naga earring	39412	380
+Yasir	small tropical fish	39408	380
+Yasir	werewolf fur	10317	380
+Yasir	bulltaur horn	44736	385
+Yasir	eye of corruption	11671	390
+Yasir	lavafungus ring	36786	390
+Yasir	naga armring	39411	390
+Yasir	silencer claws	20200	390
+Yasir	bashmu tongue	36821	400
+Yasir	colourful feathers	25089	400
+Yasir	crystallized anger	23507	400
+Yasir	frazzle skin	20199	400
+Yasir	sabretooth	10311	400
+Yasir	snake skin	9694	400
+Yasir	streaked devourer maw	36773	400
+Yasir	wyrm scale	9665	400
+Yasir	odd organ	23510	410
+Yasir	quara pincers	11490	410
+Yasir	eyeless devourer maw	36775	420
+Yasir	kollos shell	14077	420
+Yasir	mutated bat ear	9662	420
+Yasir	piece of dead brain	9663	420
+Yasir	curious matter	23511	430
+Yasir	deepling claw	14044	430
+Yasir	draken wristbands	11659	430
+Yasir	noble turban	11486	430
+Yasir	broken iks sandals	40534	440
+Yasir	dead weight	20202	450
+Yasir	scythe leg	10312	450
+Yasir	spidris mandible	14082	450
+Yasir	two-headed turtle heads	39409	460
+Yasir	sphinx feather	31437	470
+Yasir	dragolisk poison gland	44747	475
+Yasir	hellspawn tail	10304	475
+Yasir	bulltaur armor scrap	44738	480
+Yasir	liodile fang	40583	480
+Yasir	pool of chitinous glue	20207	480
+Yasir	small notebook	11450	480
+Yasir	unholy bone	10316	480
+Yasir	weretiger tooth	43730	490
+Yasir	afflicted strider worms	36790	500
+Yasir	bed of nails	25743	500
+Yasir	bowl of terror sweat	20204	500
+Yasir	cultish symbol	11455	500
+Yasir	deepworm jaws	27594	500
+Yasir	gland	8143	500
+Yasir	hellhound slobber	9637	500
+Yasir	iron ore	5880	500
+Yasir	legionnaire flags	10417	500
+Yasir	little bowl of myrrh	25697	500
+Yasir	pair of old bracers	32705	500
+Yasir	phantasmal hair	32704	500
+Yasir	quara bone	11491	500
+Yasir	small treasure chest	35571	500
+Yasir	spectral gold nugget	32724	500
+Yasir	streaked devourer eyes	36772	500
+Yasir	tunnel tyrant head	27595	500
+Yasir	hideous chunk	16140	510
+Yasir	girtablilu warrior carapace	36971	520
+Yasir	nimmersatt's seal	44743	520
+Yasir	sea serpent scale	9666	520
+Yasir	broken iks faulds	40531	530
+Yasir	lizard heart	31340	530
+Yasir	bulltaur hoof	44737	540
+Yasir	humongous chunk	16139	540
+Yasir	blemished spawn abdomen	36779	550
+Yasir	cave devourer eyes	27599	550
+Yasir	crab man claws	40582	550
+Yasir	dragon tongue	24938	550
+Yasir	draken sulphur	11658	550
+Yasir	high guard flag	10415	550
+Yasir	wardragon claw	44748	550
+Yasir	broken iks headpiece	40532	560
+Yasir	staff piece	44741	560
+Yasir	corrupt naga scales	39415	570
+Yasir	old girtablilu carapace	36972	570
+Yasir	rogue naga scales	39416	570
+Yasir	werecrocodile tongue	43729	570
+Yasir	atab's mitmah helmet	44729	580
+Yasir	bashmu fang	36820	600
+Yasir	boar man hoof	40584	600
+Yasir	cave devourer maw	27600	600
+Yasir	hydra head	10282	600
+Yasir	lavaworm spike roots	36769	600
+Yasir	silencer resonating chamber	20201	600
+Yasir	strand of medusa hair	10309	600
+Yasir	streaked devourer legs	36774	600
+Yasir	yielowax	12742	600
+Yasir	zaogun flag	10413	600
+Yasir	blazing bone	16131	610
+Yasir	encrypted notes	44739	620
+Yasir	scorpion charm	36822	620
+Yasir	carnivostrich feather	40586	630
+Yasir	book page	28569	640
+Yasir	broken iks cuirass	40533	640
+Yasir	cave chimera leg	36788	650
+Yasir	cobra crest	31678	650
+Yasir	deepworm spike roots	27593	650
+Yasir	eye of a weeper	16132	650
+Yasir	eyeless devourer legs	36776	650
+Yasir	falcon crest	28823	650
+Yasir	goosebump leather	20205	650
+Yasir	varnished diremaw legs	36782	670
+Yasir	rhindeer antlers	40587	680
+Yasir	scale of corruption	11673	680
+Yasir	broken iks spear	40535	685
+Yasir	dragolisk eye	44746	690
+Yasir	corrupted flag	10409	700
+Yasir	dragon blood	24937	700
+Yasir	frazzle tongue	20198	700
+Yasir	ghastly dragon head	10449	700
+Yasir	mystical hourglass	9660	700
+Yasir	tunnel tyrant shell	27596	700
+Yasir	inkwell	28568	720
+Yasir	harpy feathers	40585	730
+Yasir	wardragon tooth	44749	730
+Yasir	tremendous tyrant shell	36784	740
+Yasir	lavaworm spikes	36770	750
+Yasir	varnished diremaw brainpan	36781	750
+Yasir	blemished spawn head	36778	800
+Yasir	bundle of cursed straw	9688	800
+Yasir	cliff strider claw	16134	800
+Yasir	deepworm spikes	27592	800
+Yasir	mummified demon finger	49908	800
+Yasir	winged tail	10313	800
+Yasir	strange substance	44740	810
+Yasir	ensouled essence	32698	820
+Yasir	molten dragon essence	44744	840
+Yasir	amber souvenir	48508	850
+Yasir	chasm spawn head	27602	850
+Yasir	withered pauldrons	27607	850
+Yasir	afflicted strider head	36789	900
+Yasir	eyeless devourer tongue	36777	900
+Yasir	lavafungus head	36785	900
+Yasir	trapped bad dream monster	20203	900
+Yasir	withered scalp	27608	900
+Yasir	tremendous tyrant head	36783	930
+Yasir	demon root	48510	950
+Yasir	fafnar symbol	31443	950
+Yasir	grant of arms	28824	950
+Yasir	idol of the forge	44742	950
+Yasir	blemished spawn tail	36780	1000
+Yasir	broken macuahuitl	40530	1000
+Yasir	demon horn	5954	1000
+Yasir	demonic finger	12541	1000
+Yasir	luminous orb	11454	1000
+Yasir	single human eye	25696	1000
+Yasir	lavaworm jaws	36771	1100
+Yasir	mega dragon heart	44745	1100
+Yasir	quill	28567	1100
+Yasir	vexclaw talon	22728	1100
+Yasir	capricious robe	34145	1200
+Yasir	cave chimera head	36787	1200
+Yasir	distorted robe	34149	1200
+Yasir	infernal robe	34146	1200
+Yasir	mould robe	34148	1200
+Yasir	ripptor scales	39391	1200
+Yasir	roots	33938	1200
+Yasir	some grimeleech wings	22730	1200
+Yasir	vibrant robe	34144	1200
+Yasir	resinous fish fin	48509	1250
+Yasir	apron	33933	1300
+Yasir	headpecker feather	39388	1300
+Yasir	pair of hellflayer horns	22729	1300
+Yasir	silken bookmark	28566	1300
+Yasir	patch of fine cloth	28821	1350
+Yasir	hand	33936	1450
+Yasir	resin parasite	48511	1450
+Yasir	telescope eye	33934	1600
+Yasir	stalking seeds	39384	1800
+Yasir	lime tart	48255	1870
+Yasir	broken visor	20184	1900
+Yasir	sulphur powder	39376	1900
+Yasir	bat decoration	6491	2000
+Yasir	behemoth claw	5930	2000
+Yasir	cat's paw	5479	2000
+Yasir	human teeth	36807	2000
+Yasir	nighthunter wing	39381	2000
+Yasir	nose ring	5804	2000
+Yasir	porcelain mask	25088	2000
+Yasir	sniper gloves	5875	2000
+Yasir	capricious heart	34138	2100
+Yasir	distorted heart	34142	2100
+Yasir	infernal heart	34139	2100
+Yasir	mould heart	34141	2100
+Yasir	sineater wing	50057	2100
+Yasir	vibrant heart	34143	2100
+Yasir	emerald tortoise shell	39379	2150
+Yasir	violet glass plate	29347	2150
+Yasir	rod	33929	2200
+Yasir	sulphider shell	39375	2200
+Yasir	gorger antlers	50059	2250
+Yasir	prehemoth claw	39383	2300
+Yasir	wafer paper flower	48251	2350
+Yasir	mercurial wing	39395	2500
+Yasir	sabretooth fur	39378	2500
+Yasir	brinebrute claw	50056	2600
+Yasir	ripptor claw	39389	2600
+Yasir	brigadeiro	48252	2640
+Yasir	gorerilla tail	39393	2650
+Yasir	churro heart	48254	2680
+Yasir	crown	33935	2700
+Yasir	undertaker fangs	39380	2700
+Yasir	gorerilla mane	39392	2750
+Yasir	beijinho	48253	2780
+Yasir	broodrider saddle	50058	2800
+Yasir	headpecker beak	39387	2800
+Yasir	mantosaurus jaw	39386	2800
+Yasir	gore horn	39377	2900
+Yasir	wad of fairy floss	48544	2910
+Yasir	hellhunter eye	50055	2950
+Yasir	basalt crumbs	43858	3000
+Yasir	hazardous robe	34147	3000
+Yasir	prehemoth horns	39382	3000
+Yasir	sight of surrender's eye	20183	3000
+Yasir	skeleton decoration	6525	3000
+Yasir	spellreaper staff totem	50054	3100
+Yasir	cry-stal	39394	3200
+Yasir	head (many faces)	33932	3200
+Yasir	head (brachiodemon)	33937	3500
+Yasir	crawler's essence	33982	3700
+Yasir	darklight basalt chunk	43852	3800
+Yasir	rotten roots	43849	3800
+Yasir	jaws	34014	3900
+Yasir	broken ring of ending	12737	4000
+Yasir	darklight core	43853	4100
+Yasir	bloodstained scythe	50101	4200
+Yasir	worm sponge	43848	4200
+Yasir	dark obsidian splinter	43850	4400
+Yasir	rotten vermin ichor	43847	4500
+Yasir	slimy leg	27623	4500
+Yasir	blooded worm	43857	4700
+Yasir	closed pocket sundial	43888	5000
+Yasir	dracoyle statue	9034	5000
+Yasir	dracoyle statue (enchanted)	9035	5000
+Yasir	hazardous heart	34140	5000
+Yasir	moon compass	43739	5000
+Yasir	tentacle piece	11666	5000
+Yasir	decayed finger bone	43846	5100
+Yasir	bloated maggot	43856	5200
+Yasir	darklight matter	43851	5500
+Yasir	basalt core	43859	5800
+Yasir	cursed bone	32774	6000
+Yasir	golden cheese wedge	35581	6000
+Yasir	soul stone	5809	6000
+Yasir	taiyaki ice cream	48273	6750
+Yasir	golden dustbin	35579	7000
+Yasir	broken key ring	11652	8000
+Yasir	damaged worm head	27620	8000
+Yasir	dragon claw	5919	8000
+Yasir	huge spiky snail shell	27627	8000
+Yasir	ivory comb	32773	8000
+Yasir	longing eyes	27624	8000
+Yasir	magic sulphur	5904	8000
+Yasir	golden skull	35580	9000
+Yasir	bones of zorvorax	24942	10000
+Yasir	chitinous mouth (baron from below)	27622	10000
+Yasir	chitinous mouth (count of the core)	27626	10000
+Yasir	flask of warrior's sweat	5885	10000
+Yasir	giant tentacle	27619	10000
+Yasir	horn of kalyassa	24941	10000
+Yasir	scale of gelidrazah	24939	10000
+Yasir	silver hand mirror	32772	10000
+Yasir	tooth of tazhadur	24940	10000
+Yasir	golden sun coin	43734	11000
+Yasir	golden tiger coin	43735	11000
+Yasir	silver foxmouse coin	43733	11000
+Yasir	silver moon coin	43732	11000
+Yasir	tiara	35578	11000
+Yasir	goblet of gloom	34022	12000
+Yasir	brooch of embracement	34023	14000
+Yasir	gruesome fan	34024	15000
+Yasir	harpoon of a giant snail	27625	15000
+Yasir	huge shell	27621	15000
+Yasir	pristine worm head	27618	15000
+Yasir	moon pin	43736	18000
+Yasir	sun brooch	43737	18000
+Yasir	diabolic skull	34025	19000
+Yasir	enchanted chicken wing	5891	20000
+Yasir	young lich worm	31590	25000
+Yasir	tentacle of tentugly	35611	27000
+Yasir	ancient liche bone	31588	28000
+Yasir	morbid tapestry	34170	30000
+Yasir	angel figurine	32589	36000
+Yasir	golden mask	31324	38000
+Yasir	spirit container	5884	40000
+Yasir	sea horse figurine	31323	42000
+Yasir	brain head's right hemisphere	32580	50000
+Yasir	countess sorrow's frozen tear	6536	50000
+Yasir	dracola's eye	6546	50000
+Yasir	mr. punish's handcuffs	6537	50000
+Yasir	piece of massacre's shell	6540	50000
+Yasir	the handmaiden's protector	6539	50000
+Yasir	the imperor's trident	6534	50000
+Yasir	the plasmother's remains	6535	50000
+Yasir	tentugly's eye	35610	52000
+Yasir	bloody tears	32594	70000
+Yasir	rotten heart	31589	74000
+Yasir	tentugly's jaws	35612	80000
+Yasir	broken mitmah chestplate	44727	85000
+Yasir	brain head's left hemisphere	32579	90000
+Yasir	pastry dragon	48256	95000
+Yasir	brain head's giant neuron	32578	100000
+Yasir	cheesy membership card	35614	120000
+Yasir	grimace	32593	120000
+Yasir	jagged sickle	32595	150000
+Yasir	piece of timira's sensors	39400	150000
+Yasir	ratmiral's hat	35613	150000
+Yasir	izcandar's snow globe	29944	180000
+Yasir	writhing heart	32599	185000
+Yasir	exalted seal	44750	190000
+Yasir	urmahlullu's tail	31622	210000
+Yasir	one of timira's many heads	39399	215000
+Yasir	old royal diary	36808	220000
+Yasir	ravenous circlet	32597	220000
+Yasir	izcandar's sundial	29945	225000
+Yasir	splintered mitmah gem	44728	225000
+Yasir	brainstealer's tissue	36794	240000
+Yasir	malofur's lunchbox	30088	240000
+Yasir	urmahlullu's paw	31624	245000
+Yasir	alptramun's toothbrush	29943	270000
+Yasir	crystallised dragon blood	44752	270000
+Yasir	plagueroot offshoot	30087	280000
+Yasir	brainstealer's brain	36795	300000
+Yasir	root tentacle	48516	300000
+Yasir	dark bell	32596	310000
+Yasir	curl of hair	36809	320000
+Yasir	writhing brain	32600	370000
+Yasir	gold-scaled sentinel	44751	380000
+Yasir	medal of valiance	31591	410000
+Yasir	noble cape	31593	425000
+Yasir	noble amulet	31595	430000
+Yasir	brainstealer's brainwave	36796	440000
+Yasir	token of love	31594	440000
+Yasir	arbaziloth shoulder piece	50067	450000
+Yasir	smoldering eye	39543	470000
+Yasir	signet ring	31592	480000
+Yasir	pale worm's scalp	32598	489000
+Yasir	urmahlullu's mane	31623	490000
+Yasir	fish eye	48517	500000
+Yasir	maxxenius head	29942	500000
+Yasir	malice's horn	33920	620000
+Yasir	beast's nightmare-cushion	29946	630000
+Yasir	cruelty's claw	33922	640000
+Yasir	abomination's eye	36792	650000
+Yasir	abomination's tail	36791	700000
+Yasir	cruelty's chest	33923	720000
+Yasir	vial of hatred	33927	737000
+Yasir	spite's spirit	33926	840000
+Yasir	malice's spine	33921	850000
+Yasir	ichgahal's fungal infestation	43964	900000
+Yasir	abomination's tongue	36793	950000
+Yasir	greed's arm	33924	950000
+Yasir	murcion's mycelium	43965	950000
+Yasir	vemiath's infused basalt	43967	1000000
+Yasir	chagorz igneous obsidian	43966	1100000
+Yasir	cobalt ridge	39037	1490000
+Yasir	megalomania's skull	33925	1500000
+Yasir	rotrender claw	50066	1800000
+Yasir	megalomania's essence	33928	1900000
+Yasir	bakragore's amalgamation	43968	2000000
+Yasir	rotrender scalp	50065	2500000
+Yasir	figurine of hatred	34020	2700000
+Yasir	figurine of malice	34018	2800000
+Yasir	figurine of greed	34021	2900000
+Yasir	figurine of spite	33952	3000000
+Yasir	figurine of cruelty	34019	3100000
+Yasir	putrefactive figurine	43962	3200000
+Yasir	morshabaal's extract	37810	3250000
+Yasir	darklight figurine	43961	3400000
+Yasir	figurine of megalomania	33953	5000000
+Yasir	morshabaal's brain	37613	5000000
+Yasir	figurine of bakragore	43963	5400000

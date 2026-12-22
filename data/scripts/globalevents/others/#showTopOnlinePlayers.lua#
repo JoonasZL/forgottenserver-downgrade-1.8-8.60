@@ -1,0 +1,129 @@
+-- Mostra sempre os 3 maiores players (independente de estarem online)
+-- Ajuste o intervalo de atualização e as posições abaixo.
+
+local checkIntervalMinutes = 1 -- recomenda-se alguns minutos entre revisões do ranking
+
+-- Posições onde as criaturas "placar" ficam
+local TOP_POSITIONS = {
+    Position(32378, 32213, 7),
+    Position(32377, 32212, 7),
+    Position(32379, 32212, 7),
+}
+
+-- Estado interno dos monstros do placar
+local topMonsters = {
+    [1] = { monsterId = 0 },
+    [2] = { monsterId = 0 },
+    [3] = { monsterId = 0 },
+}
+
+-- Util: outfit padrão para placeholder
+local function setMonsterDefaultSettings(monster)
+    monster:rename("Top Player [LvL: ??]", "a top online placeholder creature")
+    local outfit = monster:getOutfit()
+    outfit.lookType = 0
+    outfit.lookTypeEx = 32589
+    monster:changeSpeed(-monster:getSpeed())
+    monster:setOutfit(outfit)
+end
+
+-- Cria a criatura “placar” em uma posição específica
+local function createTopScoreMonster(index)
+    local monster = Game.createMonster("deer", TOP_POSITIONS[index], false, true)
+    if not monster then
+        return nil
+    end
+    monster:setDropLoot(false)
+    topMonsters[index].monsterId = monster:getId()
+    setMonsterDefaultSettings(monster)
+    return monster
+end
+
+-- Busca TOP 3 no banco (ignora staff/deletados)
+-- Ajuste a query se seu schema for diferente (ex.: sem coluna level).
+local function fetchTopThreePlayers()
+    local list = {}
+    local q = [[
+        SELECT id, name, level, experience,
+               looktype, lookaddons, lookhead, lookbody, looklegs, lookfeet, lookmount
+        FROM players
+        WHERE deleted = 0 AND group_id < 2
+        ORDER BY level DESC, experience DESC
+        LIMIT 3;
+    ]]
+    local resultId = db.storeQuery(q)
+    if resultId then
+        local i = 1
+        repeat
+            list[i] = {
+                id = result.getNumber(resultId, "id"),
+                name = result.getString(resultId, "name"),
+                level = result.getNumber(resultId, "level"),
+                outfit = {
+                    lookType  = result.getNumber(resultId, "looktype"),
+                    lookAddons= result.getNumber(resultId, "lookaddons"),
+                    lookHead  = result.getNumber(resultId, "lookhead"),
+                    lookBody  = result.getNumber(resultId, "lookbody"),
+                    lookLegs  = result.getNumber(resultId, "looklegs"),
+                    lookFeet  = result.getNumber(resultId, "lookfeet"),
+                    lookMount = result.getNumber(resultId, "lookmount")
+                }
+            }
+            i = i + 1
+        until not result.next(resultId)
+        result.free(resultId)
+    end
+    return list
+end
+
+-- Aplica os dados do ranking em cada criatura do placar
+local function applyRankingToMonsters(topList)
+    for i = 1, 3 do
+        local entry = topList[i]
+        local monster = Monster(topMonsters[i].monsterId)
+
+        if not monster then
+            monster = createTopScoreMonster(i)
+        end
+
+        if monster then
+            if entry then
+                -- Nome + descrição (#posição)
+                local newName = string.format("%s [Lv: %d]", entry.name, entry.level)
+                monster:rename(newName, "the current #" .. i .. " top player " .. newName)
+
+                -- Seta outfit do player (offline/online não importa)
+                monster:setOutfit(entry.outfit or monster:getOutfit())
+            else
+                -- Caso não haja dado (menos de 3 players), configura placeholder
+                setMonsterDefaultSettings(monster)
+            end
+        end
+    end
+end
+
+-- GlobalEvent que atualiza periodicamente o TOP 3 (sem depender de online)
+local geThink = GlobalEvent("showTopPlayers_alwaysTop3")
+
+function geThink.onThink(interval)
+    local topList = fetchTopThreePlayers()
+    applyRankingToMonsters(topList)
+    return true
+end
+
+geThink:interval(checkIntervalMinutes * 60 * 1000)
+geThink:register()
+
+-- No startup, cria as criaturas e já aplica o ranking inicial
+local geStartup = GlobalEvent("startup_showTopPlayers_alwaysTop3")
+
+function geStartup.onStartup()
+    for i = 1, 3 do
+        createTopScoreMonster(i)
+    end
+    local topList = fetchTopThreePlayers()
+    applyRankingToMonsters(topList)
+    return true
+end
+
+geStartup:register()

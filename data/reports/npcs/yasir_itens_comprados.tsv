@@ -1,0 +1,739 @@
+﻿Item	ID	PrecoPagoGold
+wood	5901	5
+acorn	10296	10
+lump of dirt	9692	10
+pig foot	9693	10
+poison spider shell	11485	10
+powder herb	3739	10
+spider fangs	8031	10
+badger fur	903	15
+cobra tongue	9634	15
+piece of crocodile leather	10279	15
+star herb	3736	15
+wool	10319	15
+broken helmet	11453	20
+damselfly wing	17458	20
+downy feather	11684	20
+fern	3737	20
+glob of mercury	9053	20
+goblin ear	11539	20
+piece of archer armor	11483	20
+sandcrawler shell	10456	20
+stone herb	3735	20
+swamp grass	9686	20
+swampling moss	17822	20
+winter wolf fur	10295	20
+damselfly eye	17463	25
+fir cone	19111	25
+glob of acid slime	9054	25
+nettle spit	11476	25
+pile of grave earth	11484	25
+scorpion tail	9651	25
+shaggy tail	10407	25
+troll green	3741	25
+centipede leg	10301	28
+bamboo stick	11445	30
+broken crossbow	11451	30
+bunch of troll hair	9689	30
+chicken feather	5890	30
+flask of embalming fluid	11466	30
+frosty ear of a troll	9648	30
+girlish hair decoration	11443	30
+glob of tar	9055	30
+hatched rorc egg	18997	30
+orc leather	11479	30
+pelvis bone	11481	30
+piece of swampling wood	17823	30
+polar bear paw	9650	30
+rotten piece of cloth	10291	30
+warwolf fur	10318	30
+bola	17809	35
+broken shamanic staff	11452	35
+carrion worm fang	10275	35
+crab pincers	10272	35
+dowser	19110	35
+silky fur	10292	35
+earflap	17819	40
+half-digested stones	27369	40
+honeycomb	5902	40
+horoscope	18926	40
+red hair dye	17855	40
+veal	32009	40
+compass	10302	45
+elvish talisman	9635	45
+piece of scarab shell	9641	45
+shamanic hood	11478	45
+dark rosary	10303	48
+antlers	10297	50
+bat wing	5894	50
+beer tap	32114	50
+carniphila seeds	10300	50
+cheese cutter	17817	50
+elven scouting glass	11464	50
+heaven blossom	3657	50
+luminescent crystal pickaxe	32711	50
+marsh stalker feather	17462	50
+mutated flesh	10308	50
+piece of warrior armor	11482	50
+poisonous slime	9640	50
+skunk tail	10274	50
+striped fur	10293	50
+terramite eggs	10453	50
+trollroot	11515	50
+banana sash	11511	55
+cyclops toe	9657	55
+half-digested piece of meat	10283	55
+venison	18995	55
+blue glass plate	29345	60
+ghoul snack	11467	60
+lion's mane	9691	60
+meat hammer	32093	60
+miraculum	11474	60
+protective charm	11444	60
+terramite legs	10454	60
+tooth file	18924	60
+witch broom	9652	60
+marsh stalker beak	17461	65
+rope belt	11492	66
+gloom wolf fur	22007	70
+hardened bone	5925	70
+rorc feather	18993	70
+small pitchfork	11513	70
+wolf paw	5897	70
+minotaur horn	11472	75
+nettle blossom	10314	75
+bonelord eye	5898	80
+deepling scales	14017	80
+demonic skeletal hand	9647	80
+geomancer's robe	11458	80
+hunter's quiver	11469	80
+lancer beetle shell	10455	80
+mad froth	17854	80
+minotaur leather	5878	80
+rare earth	27301	80
+skull belt	11480	80
+tarantula egg	10281	80
+half-eaten brain	9659	85
+orcish gear	11477	85
+deepling breaktime snack	14011	90
+elven astral observer	11465	90
+gauze bandage	9649	90
+ghostly tissue	9690	90
+holy orchid	5922	90
+incantation notes	18929	90
+lancet	18925	90
+turtle shell	5899	90
+small flask of eyedrops	11512	95
+spooky blue eye	9642	95
+terrorbird beak	10273	95
+bear paw	5896	100
+bloody pincers	9633	100
+broken halberd	10418	100
+brown piece of cloth	5913	100
+dragon's tail	11457	100
+fox paw	27462	100
+green dragon leather	5877	100
+green dragon scale	5920	100
+kongra's shoulderpad	11471	100
+mammoth tusk	10321	100
+milk churn	32011	100
+spider silk	5879	100
+spiked iron ball	10408	100
+stonerefiner's skull	27606	100
+thorn	9643	100
+tusk	3044	100
+vampire dust	5905	100
+white piece of cloth	5909	100
+bloody dwarven beard	17827	110
+colourful feather	11514	110
+pirate coin	35572	110
+purple robe	11473	110
+widow's mandibles	10411	110
+elven hoof	18994	115
+haunted piece of wood	9683	115
+ape fur	5883	120
+book of prayers	9646	120
+broken slicer	11661	120
+chasm spawn tail	27604	120
+cow bell	32012	120
+dirty turban	11456	120
+geomancer's staff	11463	120
+lizard scale	5881	120
+lost soul	32227	120
+rorc egg	18996	120
+rotten feather	40527	120
+safety pin	11493	120
+stone wing	10278	120
+tattered piece of robe	9684	120
+wild flowers	25691	120
+wimp tooth chain	17847	120
+broken longbow	34161	130
+dung ball	14225	130
+high guard shoulderplates	10416	130
+lump of earth	10305	130
+swarmer antenna	14076	130
+ritual tooth	40528	135
+jungle moa feather	39403	140
+lost bracers	17853	140
+quara tentacle	11487	140
+bone fetish	17831	150
+bone shoulderplate	10404	150
+bone toothpick	24380	150
+cheesy figurine	17818	150
+compound eye	14083	150
+cultish robe	9639	150
+elder bonelord tentacle	10276	150
+eye of a deepling	12730	150
+fish fin	5895	150
+grappling hook	35588	150
+lizard leather	5876	150
+mutated rat tail	9668	150
+orc tooth	10196	150
+parder fur	39418	150
+parder tooth	39417	150
+seeds	647	150
+shimmering beetles	25686	150
+small oil lamp	2933	150
+thick fur	10307	150
+vampire's cape chain	18927	150
+yellow piece of cloth	5914	150
+zaogun shoulderplates	10414	150
+basalt figurine	17857	160
+frost giant pelt	9658	160
+holy ash	17850	160
+jungle moa claw	39404	160
+werebadger claws	22051	160
+wereboar tusks	22054	165
+skull shatterer	17849	170
+terramite shell	10452	170
+dragon priest's wandtip	10444	175
+gold-brocaded cloth	40529	175
+rhino hide	24388	175
+wereboar hooves	22053	175
+book of necromantic rituals	10320	180
+cracked alabaster vase	24385	180
+deepling warts	14012	180
+green bandage	25697	180
+green glass plate	29346	180
+jewelled belt	11470	180
+ogre ear stud	22188	180
+pirat's tail	35573	180
+werewolf fangs	22052	180
+werebadger skull	22055	185
+werebear fur	22057	185
+black hood	9645	190
+bonecarving knife	17830	190
+goanna meat	31560	190
+lion cloak patch	34162	190
+waspoid wing	14081	190
+werebear skull	22056	195
+beetle carapace	24381	200
+blue piece of cloth	5912	200
+boggy dreads	9667	200
+dandelion seeds	25695	200
+fairy wings	25694	200
+fig leaf	25742	200
+fur shred	34164	200
+green piece of cloth	5910	200
+guidebook	25745	200
+mouldy powder	35596	200
+red dragon leather	5948	200
+red dragon scale	5882	200
+shamanic talisman	22184	200
+strange symbol	3058	200
+undead heart	10450	200
+warmaster's wristguards	10405	200
+werefox tail	27463	200
+dream essence egg	30005	205
+basalt fetish	17856	210
+bony tail	10277	210
+brimstone shell	11703	210
+broken mitmah necklace	44438	210
+crawler head plating	14079	210
+katex' blood	34100	210
+lion seal	34163	210
+ogre nose ring	22189	210
+pieces of magic chalk	18930	210
+poison gland	29348	210
+bright bell	30324	220
+hydrophytes	39410	220
+manticore tail	31439	220
+werehyaena nose	33943	220
+blue goanna scale	31559	230
+broken throwing axe	17851	230
+carnisylvan bark	36806	230
+deepling guard belt buckle	14010	230
+scroll of heroic deeds	11510	230
+utua's poison	34101	230
+chasm spawn abdomen	27603	240
+lamassu horn	31442	240
+tail of corruption	11672	240
+yapunac dagger	44440	240
+carnisylvan finger	36805	250
+colourful snail shell	25696	250
+crystal bone	23521	250
+dark bell	30325	250
+glistening bone	23522	250
+golden brush	25689	250
+jungle moa egg	39405	250
+lost husher's staff	17848	250
+necromantic robe	11475	250
+perfect behemoth fang	5893	250
+petrified scream	10420	250
+plasma pearls	23506	250
+sample of monster blood	27874	250
+shark fins	35574	250
+skull fetish	22191	250
+small energy ball	23524	250
+spectral silver nugget	32725	250
+torn shirt	25744	250
+weaver's wandtip	10397	250
+ancient belt buckle	24384	260
+condensed energy	23501	260
+goanna claw	31561	260
+purified soul	32228	260
+rhino horn	24389	265
+wyvern talisman	9644	265
+diremaw legs	27598	270
+empty honey glass	31331	270
+energy vein	23508	270
+frozen lightning	23519	270
+golden lotus brooch	21974	270
+lion crest	34160	270
+plasmatic lightning	23520	270
+red goanna scale	31558	270
+vampire teeth	9685	275
+crystal of the mitmah	44439	280
+cultish mask	9638	280
+damaged armor plates	28822	280
+frosty heart	9661	280
+lost basher's spike	17826	280
+mantassin tail	11489	280
+scarab pincers	9631	280
+sparkion stings	23505	280
+spellsinger's seal	14008	280
+werepanther claw	43731	280
+yirkas' egg	34102	280
+deeptags	14013	290
+sparkion claw	23502	290
+black wool	11448	300
+dangerous proto matter	23515	300
+demon dust	5526	300
+energy ball	23523	300
+instable proto matter	23516	300
+ivory carving	33945	300
+lizard essence	11680	300
+red piece of cloth	5911	300
+rhino horn carving	24386	300
+sparkion tail	23503	300
+srezz' eye	34103	300
+strange proto matter	23513	300
+volatile proto matter	23514	300
+manticore ear	31440	310
+solid rage	23517	310
+sparkion legs	23504	310
+blood preservation	11449	320
+cursed shoulder spikes	10410	320
+makara tongue	39402	320
+tarnished rhino figurine	24387	320
+waspoid claw	14080	320
+flotsam	39407	330
+key to the drowned library	14009	330
+lamassu hoof	31441	330
+broken draken mail	11660	340
+naga archer scales	39413	340
+naga warrior scales	39414	340
+spitter nose	14078	340
+bashmu feather	36823	350
+cave devourer legs	27601	350
+diremaw brainpan	27597	350
+glowing rune	28570	350
+hair of a banshee	11446	350
+hemp rope	20206	350
+makara fin	39401	350
+peacock feather fan	21975	350
+quara eye	11488	350
+spark sphere	23518	350
+werehyaena talisman	33944	350
+blood tincture in a vial	18928	360
+coral branch	39406	360
+deepling ridge	14041	360
+essence of a bad dream	10306	360
+sphinx tiara	31438	360
+ice flower	30058	370
+fiery heart	9636	375
+brimstone fangs	11702	380
+giant eye	10280	380
+naga earring	39412	380
+small tropical fish	39408	380
+werewolf fur	10317	380
+bulltaur horn	44736	385
+eye of corruption	11671	390
+lavafungus ring	36786	390
+naga armring	39411	390
+silencer claws	20200	390
+bashmu tongue	36821	400
+colourful feathers	25089	400
+crystallized anger	23507	400
+frazzle skin	20199	400
+sabretooth	10311	400
+snake skin	9694	400
+streaked devourer maw	36773	400
+wyrm scale	9665	400
+odd organ	23510	410
+quara pincers	11490	410
+eyeless devourer maw	36775	420
+kollos shell	14077	420
+mutated bat ear	9662	420
+piece of dead brain	9663	420
+curious matter	23511	430
+deepling claw	14044	430
+draken wristbands	11659	430
+noble turban	11486	430
+broken iks sandals	40534	440
+dead weight	20202	450
+scythe leg	10312	450
+spidris mandible	14082	450
+two-headed turtle heads	39409	460
+sphinx feather	31437	470
+dragolisk poison gland	44747	475
+hellspawn tail	10304	475
+bulltaur armor scrap	44738	480
+liodile fang	40583	480
+pool of chitinous glue	20207	480
+small notebook	11450	480
+unholy bone	10316	480
+weretiger tooth	43730	490
+afflicted strider worms	36790	500
+bed of nails	25743	500
+bowl of terror sweat	20204	500
+cultish symbol	11455	500
+deepworm jaws	27594	500
+gland	8143	500
+hellhound slobber	9637	500
+iron ore	5880	500
+legionnaire flags	10417	500
+little bowl of myrrh	25697	500
+pair of old bracers	32705	500
+phantasmal hair	32704	500
+quara bone	11491	500
+small treasure chest	35571	500
+spectral gold nugget	32724	500
+streaked devourer eyes	36772	500
+tunnel tyrant head	27595	500
+hideous chunk	16140	510
+girtablilu warrior carapace	36971	520
+nimmersatt's seal	44743	520
+sea serpent scale	9666	520
+broken iks faulds	40531	530
+lizard heart	31340	530
+bulltaur hoof	44737	540
+humongous chunk	16139	540
+blemished spawn abdomen	36779	550
+cave devourer eyes	27599	550
+crab man claws	40582	550
+dragon tongue	24938	550
+draken sulphur	11658	550
+high guard flag	10415	550
+wardragon claw	44748	550
+broken iks headpiece	40532	560
+staff piece	44741	560
+corrupt naga scales	39415	570
+old girtablilu carapace	36972	570
+rogue naga scales	39416	570
+werecrocodile tongue	43729	570
+atab's mitmah helmet	44729	580
+bashmu fang	36820	600
+boar man hoof	40584	600
+cave devourer maw	27600	600
+hydra head	10282	600
+lavaworm spike roots	36769	600
+silencer resonating chamber	20201	600
+strand of medusa hair	10309	600
+streaked devourer legs	36774	600
+yielowax	12742	600
+zaogun flag	10413	600
+blazing bone	16131	610
+encrypted notes	44739	620
+scorpion charm	36822	620
+carnivostrich feather	40586	630
+book page	28569	640
+broken iks cuirass	40533	640
+cave chimera leg	36788	650
+cobra crest	31678	650
+deepworm spike roots	27593	650
+eye of a weeper	16132	650
+eyeless devourer legs	36776	650
+falcon crest	28823	650
+goosebump leather	20205	650
+varnished diremaw legs	36782	670
+rhindeer antlers	40587	680
+scale of corruption	11673	680
+broken iks spear	40535	685
+dragolisk eye	44746	690
+corrupted flag	10409	700
+dragon blood	24937	700
+frazzle tongue	20198	700
+ghastly dragon head	10449	700
+mystical hourglass	9660	700
+tunnel tyrant shell	27596	700
+inkwell	28568	720
+harpy feathers	40585	730
+wardragon tooth	44749	730
+tremendous tyrant shell	36784	740
+lavaworm spikes	36770	750
+varnished diremaw brainpan	36781	750
+blemished spawn head	36778	800
+bundle of cursed straw	9688	800
+cliff strider claw	16134	800
+deepworm spikes	27592	800
+mummified demon finger	49908	800
+winged tail	10313	800
+strange substance	44740	810
+ensouled essence	32698	820
+molten dragon essence	44744	840
+amber souvenir	48508	850
+chasm spawn head	27602	850
+withered pauldrons	27607	850
+afflicted strider head	36789	900
+eyeless devourer tongue	36777	900
+lavafungus head	36785	900
+trapped bad dream monster	20203	900
+withered scalp	27608	900
+tremendous tyrant head	36783	930
+demon root	48510	950
+fafnar symbol	31443	950
+grant of arms	28824	950
+idol of the forge	44742	950
+blemished spawn tail	36780	1000
+broken macuahuitl	40530	1000
+demon horn	5954	1000
+demonic finger	12541	1000
+luminous orb	11454	1000
+single human eye	25696	1000
+lavaworm jaws	36771	1100
+mega dragon heart	44745	1100
+quill	28567	1100
+vexclaw talon	22728	1100
+capricious robe	34145	1200
+cave chimera head	36787	1200
+distorted robe	34149	1200
+infernal robe	34146	1200
+mould robe	34148	1200
+ripptor scales	39391	1200
+roots	33938	1200
+some grimeleech wings	22730	1200
+vibrant robe	34144	1200
+resinous fish fin	48509	1250
+apron	33933	1300
+headpecker feather	39388	1300
+pair of hellflayer horns	22729	1300
+silken bookmark	28566	1300
+patch of fine cloth	28821	1350
+hand	33936	1450
+resin parasite	48511	1450
+telescope eye	33934	1600
+stalking seeds	39384	1800
+lime tart	48255	1870
+broken visor	20184	1900
+sulphur powder	39376	1900
+bat decoration	6491	2000
+behemoth claw	5930	2000
+cat's paw	5479	2000
+human teeth	36807	2000
+nighthunter wing	39381	2000
+nose ring	5804	2000
+porcelain mask	25088	2000
+sniper gloves	5875	2000
+capricious heart	34138	2100
+distorted heart	34142	2100
+infernal heart	34139	2100
+mould heart	34141	2100
+sineater wing	50057	2100
+vibrant heart	34143	2100
+emerald tortoise shell	39379	2150
+violet glass plate	29347	2150
+rod	33929	2200
+sulphider shell	39375	2200
+gorger antlers	50059	2250
+prehemoth claw	39383	2300
+wafer paper flower	48251	2350
+mercurial wing	39395	2500
+sabretooth fur	39378	2500
+brinebrute claw	50056	2600
+ripptor claw	39389	2600
+brigadeiro	48252	2640
+gorerilla tail	39393	2650
+churro heart	48254	2680
+crown	33935	2700
+undertaker fangs	39380	2700
+gorerilla mane	39392	2750
+beijinho	48253	2780
+broodrider saddle	50058	2800
+headpecker beak	39387	2800
+mantosaurus jaw	39386	2800
+gore horn	39377	2900
+wad of fairy floss	48544	2910
+hellhunter eye	50055	2950
+basalt crumbs	43858	3000
+hazardous robe	34147	3000
+prehemoth horns	39382	3000
+sight of surrender's eye	20183	3000
+skeleton decoration	6525	3000
+spellreaper staff totem	50054	3100
+cry-stal	39394	3200
+head (many faces)	33932	3200
+head (brachiodemon)	33937	3500
+crawler's essence	33982	3700
+darklight basalt chunk	43852	3800
+rotten roots	43849	3800
+jaws	34014	3900
+broken ring of ending	12737	4000
+darklight core	43853	4100
+bloodstained scythe	50101	4200
+worm sponge	43848	4200
+dark obsidian splinter	43850	4400
+rotten vermin ichor	43847	4500
+slimy leg	27623	4500
+blooded worm	43857	4700
+closed pocket sundial	43888	5000
+dracoyle statue	9034	5000
+dracoyle statue (enchanted)	9035	5000
+hazardous heart	34140	5000
+moon compass	43739	5000
+tentacle piece	11666	5000
+decayed finger bone	43846	5100
+bloated maggot	43856	5200
+darklight matter	43851	5500
+basalt core	43859	5800
+cursed bone	32774	6000
+golden cheese wedge	35581	6000
+soul stone	5809	6000
+taiyaki ice cream	48273	6750
+golden dustbin	35579	7000
+broken key ring	11652	8000
+damaged worm head	27620	8000
+dragon claw	5919	8000
+huge spiky snail shell	27627	8000
+ivory comb	32773	8000
+longing eyes	27624	8000
+magic sulphur	5904	8000
+golden skull	35580	9000
+bones of zorvorax	24942	10000
+chitinous mouth (baron from below)	27622	10000
+chitinous mouth (count of the core)	27626	10000
+flask of warrior's sweat	5885	10000
+giant tentacle	27619	10000
+horn of kalyassa	24941	10000
+scale of gelidrazah	24939	10000
+silver hand mirror	32772	10000
+tooth of tazhadur	24940	10000
+golden sun coin	43734	11000
+golden tiger coin	43735	11000
+silver foxmouse coin	43733	11000
+silver moon coin	43732	11000
+tiara	35578	11000
+goblet of gloom	34022	12000
+brooch of embracement	34023	14000
+gruesome fan	34024	15000
+harpoon of a giant snail	27625	15000
+huge shell	27621	15000
+pristine worm head	27618	15000
+moon pin	43736	18000
+sun brooch	43737	18000
+diabolic skull	34025	19000
+enchanted chicken wing	5891	20000
+young lich worm	31590	25000
+tentacle of tentugly	35611	27000
+ancient liche bone	31588	28000
+morbid tapestry	34170	30000
+angel figurine	32589	36000
+golden mask	31324	38000
+spirit container	5884	40000
+sea horse figurine	31323	42000
+brain head's right hemisphere	32580	50000
+countess sorrow's frozen tear	6536	50000
+dracola's eye	6546	50000
+mr. punish's handcuffs	6537	50000
+piece of massacre's shell	6540	50000
+the handmaiden's protector	6539	50000
+the imperor's trident	6534	50000
+the plasmother's remains	6535	50000
+tentugly's eye	35610	52000
+bloody tears	32594	70000
+rotten heart	31589	74000
+tentugly's jaws	35612	80000
+broken mitmah chestplate	44727	85000
+brain head's left hemisphere	32579	90000
+pastry dragon	48256	95000
+brain head's giant neuron	32578	100000
+cheesy membership card	35614	120000
+grimace	32593	120000
+jagged sickle	32595	150000
+piece of timira's sensors	39400	150000
+ratmiral's hat	35613	150000
+izcandar's snow globe	29944	180000
+writhing heart	32599	185000
+exalted seal	44750	190000
+urmahlullu's tail	31622	210000
+one of timira's many heads	39399	215000
+old royal diary	36808	220000
+ravenous circlet	32597	220000
+izcandar's sundial	29945	225000
+splintered mitmah gem	44728	225000
+brainstealer's tissue	36794	240000
+malofur's lunchbox	30088	240000
+urmahlullu's paw	31624	245000
+alptramun's toothbrush	29943	270000
+crystallised dragon blood	44752	270000
+plagueroot offshoot	30087	280000
+brainstealer's brain	36795	300000
+root tentacle	48516	300000
+dark bell	32596	310000
+curl of hair	36809	320000
+writhing brain	32600	370000
+gold-scaled sentinel	44751	380000
+medal of valiance	31591	410000
+noble cape	31593	425000
+noble amulet	31595	430000
+brainstealer's brainwave	36796	440000
+token of love	31594	440000
+arbaziloth shoulder piece	50067	450000
+smoldering eye	39543	470000
+signet ring	31592	480000
+pale worm's scalp	32598	489000
+urmahlullu's mane	31623	490000
+fish eye	48517	500000
+maxxenius head	29942	500000
+malice's horn	33920	620000
+beast's nightmare-cushion	29946	630000
+cruelty's claw	33922	640000
+abomination's eye	36792	650000
+abomination's tail	36791	700000
+cruelty's chest	33923	720000
+vial of hatred	33927	737000
+spite's spirit	33926	840000
+malice's spine	33921	850000
+ichgahal's fungal infestation	43964	900000
+abomination's tongue	36793	950000
+greed's arm	33924	950000
+murcion's mycelium	43965	950000
+vemiath's infused basalt	43967	1000000
+chagorz igneous obsidian	43966	1100000
+cobalt ridge	39037	1490000
+megalomania's skull	33925	1500000
+rotrender claw	50066	1800000
+megalomania's essence	33928	1900000
+bakragore's amalgamation	43968	2000000
+rotrender scalp	50065	2500000
+figurine of hatred	34020	2700000
+figurine of malice	34018	2800000
+figurine of greed	34021	2900000
+figurine of spite	33952	3000000
+figurine of cruelty	34019	3100000
+putrefactive figurine	43962	3200000
+morshabaal's extract	37810	3250000
+darklight figurine	43961	3400000
+figurine of megalomania	33953	5000000
+morshabaal's brain	37613	5000000
+figurine of bakragore	43963	5400000

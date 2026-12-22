@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Aurico" speechbubble="1" script="Aurico.lua" walkinterval="2000" floorchange="0">
+    <health now="100" max="100" />
+    <look type="128" head="95" body="38" legs="20" feet="95" addons="3" />
+</npc>
